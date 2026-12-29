@@ -11,7 +11,7 @@ window.AMIT_TUTORIAL_DEFAULT_DATA = {
       "Welcome to Amit Tutorial & Online Service Center — All CSC, Aadhar, PAN, Voter ID, Ration Card, Sarkari Jobs, Admit Card, Results & Computer Tutorials in One Place!",
     centerNote:
       "Amit Tutorial Online Center provides fast online form submission, government portal services, certificate applications, exam result checking, and computer/exam tutorials.",
-    contactLine: "Amit Tutorial & Online Center • Open: 8:00 AM – 8:00 PM • Support: +91-XXXXXXXXXX"
+    contactLine: "Amit Tutorial & Online Center • Open: 8:00 AM – 8:00 PM • Support: +91-8825173252"
   },
   quickTiles: [
     {
